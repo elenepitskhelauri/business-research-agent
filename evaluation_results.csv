@@ -1,0 +1,43 @@
+﻿test_id,company,question,expected_answer,source_url,agent_answer,status,seconds,direct_api_cost_usd,tool_steps,keyword_coverage,human_correct_0_or_1,review_notes
+1,Nike,What is Nike's primary business?,"Nike designs and markets athletic footwear, apparel, and equipment.",https://about.nike.com,Not verified. The source does not explicitly state Nike's primary business.,completed,29.52,0.0,2,0 of 2,,
+2,Adidas,What products does Adidas sell?,"Adidas sells sports footwear, apparel, and accessories.",https://www.adidas-group.com,Not verified.,completed,28.67,0.0,2,0 of 2,,
+3,Apple,Name two categories of Apple products.,"Apple offers iPhone smartphones and Mac computers, among other products.",https://www.apple.com,Not verified. The source does not mention categories of Apple products.,completed,14.4,0.0,2,0 of 2,,
+4,Microsoft,What are two major Microsoft product areas?,Microsoft provides Microsoft 365 productivity software and Azure cloud services.,https://www.microsoft.com,Not verified.,completed,5.05,0.0,2,0 of 2,,
+5,Netflix,What is Netflix's core consumer offering?,Netflix offers streaming entertainment including films and television series.,https://about.netflix.com,GuardrailViolation: Only public HTTPS URLs are allowed,source_or_execution_error,0.89,0.0,1,0 of 2,,
+6,Spotify,What kind of content can users access on Spotify?,Spotify offers music and podcasts through its audio streaming service.,https://www.spotify.com,"Users can access various types of content on Spotify, including:
+
+* Music
+* Podcasts
+* Audiobooks
+
+These types of content are listed on the Spotify - Web Player page, which includes trending songs, popular artists, albums, and singles.",completed,20.69,0.0,2,2 of 2,,
+7,Shopify,Who uses Shopify and for what?,Merchants use Shopify to create and manage online stores and sell products.,https://www.shopify.com,"Based on the provided source, Shopify is used by:
+
+* Entrepreneurs
+* Small businesses
+* Medium-sized businesses
+* Large enterprises
+* Individuals (as solo-preneurs)
+* Global brands (e.g. Mattel)
+* Online stores
+* Retailers
+* Customers
+* Brands (e.g. Glossier, Eastfork)
+
+Shopify is used for:
+
+* Building online stores
+* Selling products online and in-person
+* Managing inventory
+* Processing payments
+* Shipping products
+* Growing globally
+* Automating tasks with Sidekick
+* Customizing storefronts with apps
+* Building custom storefronts with Hydrogen
+* Enhancing checkout experiences with Shopify Checkout
+
+Not verified.",completed,47.74,0.0,2,1 of 2,,
+8,Canva,What is Canva primarily used for?,Canva is an online visual design platform for creating graphics and presentations.,https://www.canva.com,Not verified,completed,5.6,0.0,2,0 of 2,,
+9,Zoom,What is Zoom known for?,Zoom provides video meetings and collaboration communications tools.,https://www.zoom.com,"Zoom is known for being a platform that connects people and enables endless ways to work together, as stated on their website [1].",completed,30.4,0.0,2,0 of 2,,
+10,GitHub,What do developers use GitHub for?,GitHub hosts Git repositories for software collaboration and version control.,https://github.com,"Developers use GitHub for repository hosting, code review, and collaboration.",completed,32.86,0.0,2,2 of 2,,

@@ -1,0 +1,12 @@
+[
+ {"id":1,"company":"Nike","website":"https://about.nike.com","question":"What is Nike's primary business?","expected_answer":"Nike designs and markets athletic footwear, apparel, and equipment.","required_concepts":["footwear","apparel"]},
+ {"id":2,"company":"Adidas","website":"https://www.adidas-group.com","question":"What products does Adidas sell?","expected_answer":"Adidas sells sports footwear, apparel, and accessories.","required_concepts":["footwear","apparel"]},
+ {"id":3,"company":"Apple","website":"https://www.apple.com","question":"Name two categories of Apple products.","expected_answer":"Apple offers iPhone smartphones and Mac computers, among other products.","required_concepts":["iphone","mac"]},
+ {"id":4,"company":"Microsoft","website":"https://www.microsoft.com","question":"What are two major Microsoft product areas?","expected_answer":"Microsoft provides Microsoft 365 productivity software and Azure cloud services.","required_concepts":["microsoft 365","azure"]},
+ {"id":5,"company":"Netflix","website":"https://about.netflix.com","question":"What is Netflix's core consumer offering?","expected_answer":"Netflix offers streaming entertainment including films and television series.","required_concepts":["streaming","film"]},
+ {"id":6,"company":"Spotify","website":"https://www.spotify.com","question":"What kind of content can users access on Spotify?","expected_answer":"Spotify offers music and podcasts through its audio streaming service.","required_concepts":["music","podcast"]},
+ {"id":7,"company":"Shopify","website":"https://www.shopify.com","question":"Who uses Shopify and for what?","expected_answer":"Merchants use Shopify to create and manage online stores and sell products.","required_concepts":["merchant","store"]},
+ {"id":8,"company":"Canva","website":"https://www.canva.com","question":"What is Canva primarily used for?","expected_answer":"Canva is an online visual design platform for creating graphics and presentations.","required_concepts":["design","presentation"]},
+ {"id":9,"company":"Zoom","website":"https://www.zoom.com","question":"What is Zoom known for?","expected_answer":"Zoom provides video meetings and collaboration communications tools.","required_concepts":["video","meeting"]},
+ {"id":10,"company":"GitHub","website":"https://github.com","question":"What do developers use GitHub for?","expected_answer":"GitHub hosts Git repositories for software collaboration and version control.","required_concepts":["repository","collaboration"]}
+]
